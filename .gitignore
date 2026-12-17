@@ -1,0 +1,37 @@
+# ===== Site / operator specific config (copy from *.example.*) =====
+targets.local.json
+spectrum_scanner/src/local_config.h
+*.local.*
+
+# ===== Survey output, captures & logs (contain third-party MACs/SSIDs, GPS, node IDs) =====
+*.jsonl
+*.log
+full_rf_survey_data.json
+iot_ap_deep_enumeration.json
+nodes_state.json
+flushed_nodes.json
+discovery_log.txt
+*_REPORT.md
+data/
+baselines/
+
+# ===== Flash dumps (contain Meshtastic private key, channel PSKs, node DB w/ positions) =====
+backup/*
+!backup/restore_meshtastic.sh
+*.bin
+*.elf
+
+# ===== Runtime artefacts =====
+*.sock
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ===== PlatformIO / editors / OS =====
+spectrum_scanner/.pio/
+.pio/
+.vscode/
+.idea/
+.DS_Store
+*.swp

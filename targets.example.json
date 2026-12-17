@@ -1,0 +1,5 @@
+{
+  "_comment": "Copy to targets.local.json (gitignored). Used by iot_ap_enumerator.py.",
+  "ssids": ["Example-SSID"],
+  "bssids": ["AA:BB:CC:DD:EE:FF"]
+}

@@ -1,0 +1,4 @@
+{
+  "_comment": "Copy to region.local.json (gitignored) and set your regulatory region: UNSET, US, EU_433, EU_868, JP, ANZ",
+  "region": "UNSET"
+}
